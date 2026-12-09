@@ -322,7 +322,7 @@
           subtitle: "조용한 1인실 / 전용 욕실 / 관리비 없음 / 즉시 입실",
           chips: [],
           notes: [],
-          primaryAction: { type: "kakao", label: "입실 문의", fallbackLabel: "입실 문의" },
+          primaryAction: { href: "https://open.kakao.com/o/sgGoWK0i", label: "입실 문의" },
           secondaryAction: { href: "#gallery", label: "사진 보기" },
           tertiaryAction: { type: "phone", label: "전화 문의" },
           carouselSlides: [
